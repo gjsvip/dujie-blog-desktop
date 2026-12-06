@@ -1,6 +1,6 @@
 {
   "$schema": "https://schema.tauri.app/config/2",
-  "productName": "渡劫博客",
+  "productName": "DujieBlog",
   "version": "1.0.0",
   "identifier": "com.dujie.blog",
   "build": {

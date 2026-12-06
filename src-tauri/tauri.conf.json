@@ -1,0 +1,41 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "渡劫博客",
+  "version": "1.0.0",
+  "identifier": "com.dujie.blog",
+  "build": {
+    "frontendDist": "../dist"
+  },
+  "app": {
+    "windows": [
+      {
+        "title": "渡劫博客",
+        "url": "https://blog.dujie.cc/",
+        "width": 1200,
+        "height": 820,
+        "minWidth": 480,
+        "minHeight": 600,
+        "resizable": true,
+        "fullscreen": false,
+        "center": true,
+        "decorations": true
+      }
+    ],
+    "security": {
+      "csp": null
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": "all",
+    "icon": [
+      "icons/32x32.png",
+      "icons/128x128.png",
+      "icons/128x128@2x.png",
+      "icons/icon.icns",
+      "icons/icon.ico"
+    ],
+    "shortDescription": "渡劫博客客户端",
+    "longDescription": "渡劫博客 - 把好奇心变成代码，把踩坑写成路标。Cloudflare 全栈 · 无服务器部署。"
+  }
+}
